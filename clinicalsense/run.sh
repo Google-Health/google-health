@@ -36,6 +36,7 @@ pip install -r requirements.txt
 for test_file in *_test.py; do
   python "$test_file"
 done
+python -m analysis.evaluate_test
 
 # The tests above need no network access. See README.md for the commands that
 # run Stages 0-5 and the evaluation (they require GOOGLE_API_KEY, plus ffmpeg

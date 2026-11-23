@@ -1,0 +1,1054 @@
+{
+  "models": {
+    "gemini-3.1-pro": {
+      "display_name": "Gemini 3.1 Pro",
+      "benchmarks": {
+        "youtube_reddit": {
+          "n_questions": 195,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 15.7,
+              "trials": [
+                16.92,
+                15.9,
+                14.36
+              ]
+            },
+            "QT": {
+              "mean_accuracy": 18.8,
+              "trials": [
+                18.46,
+                19.49,
+                18.46
+              ]
+            },
+            "QV": {
+              "mean_accuracy": 80.2,
+              "trials": [
+                80.0,
+                81.54,
+                78.97
+              ],
+              "by_eim_facet": {
+                "ACTION": 83.3,
+                "SPATIAL": 79.9,
+                "TEMPORAL": 72.0,
+                "APPEARANCE": 89.1
+              }
+            },
+            "QTV": {
+              "mean_accuracy": 79.5,
+              "trials": [
+                78.46,
+                80.0,
+                80.0
+              ]
+            }
+          }
+        },
+        "medvidqa": {
+          "n_questions": 318,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 19.2,
+              "trials": [
+                19.5,
+                18.87,
+                19.18
+              ]
+            },
+            "QT": {
+              "mean_accuracy": 68.8,
+              "trials": [
+                69.81,
+                68.87,
+                67.61
+              ]
+            },
+            "QV": {
+              "mean_accuracy": 81.1,
+              "trials": [
+                80.5,
+                81.13,
+                81.76
+              ],
+              "by_eim_facet": {
+                "ACTION": 84.2,
+                "SPATIAL": 74.3,
+                "TEMPORAL": 79.7,
+                "APPEARANCE": 93.5
+              }
+            },
+            "QTV": {
+              "mean_accuracy": 86.5,
+              "trials": [
+                86.48,
+                85.85,
+                87.11
+              ]
+            }
+          }
+        },
+        "simulated_telehealth": {
+          "n_questions": 1833,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 13.5,
+              "trials": [
+                13.86,
+                12.93,
+                13.8
+              ],
+              "gold_split_1187_mean": 14.0,
+              "dev_split_mean": 12.3,
+              "test_split_mean": 13.8,
+              "paper_1840_mean": 13.5
+            },
+            "QT": {
+              "mean_accuracy": 46.8,
+              "trials": [
+                47.14,
+                47.08,
+                46.15
+              ],
+              "gold_split_1187_mean": 50.4,
+              "dev_split_mean": 47.3,
+              "test_split_mean": 46.7,
+              "paper_1840_mean": 46.8
+            },
+            "QV": {
+              "mean_accuracy": 66.1,
+              "trials": [
+                65.58,
+                66.61,
+                66.12
+              ],
+              "by_eim_facet": {
+                "ACTION": 72.6,
+                "SPATIAL": 62.7,
+                "TEMPORAL": 61.4,
+                "APPEARANCE": 67.6
+              },
+              "gold_split_1187_mean": 77.1,
+              "dev_split_mean": 65.6,
+              "test_split_mean": 66.2,
+              "paper_1840_mean": 66.2
+            },
+            "QTV": {
+              "mean_accuracy": 73.6,
+              "trials": [
+                73.43,
+                73.76,
+                73.54
+              ],
+              "gold_split_1187_mean": 83.9,
+              "dev_split_mean": 70.8,
+              "test_split_mean": 74.2,
+              "paper_1840_mean": 73.6
+            }
+          }
+        }
+      }
+    },
+    "gemini-3.8-flash": {
+      "display_name": "Gemini 3.8 Flash",
+      "benchmarks": {
+        "youtube_reddit": {
+          "n_questions": 195,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 23.2,
+              "trials": [
+                22.56,
+                22.05,
+                25.13
+              ]
+            },
+            "QT": {
+              "mean_accuracy": 25.6,
+              "trials": [
+                25.13,
+                24.62,
+                27.18
+              ]
+            },
+            "QV": {
+              "mean_accuracy": 76.1,
+              "trials": [
+                74.87,
+                77.44,
+                75.9
+              ],
+              "by_eim_facet": {
+                "ACTION": 76.5,
+                "SPATIAL": 69.2,
+                "TEMPORAL": 75.3,
+                "APPEARANCE": 84.8
+              }
+            },
+            "QTV": {
+              "mean_accuracy": 76.9,
+              "trials": [
+                75.9,
+                78.97,
+                75.9
+              ]
+            }
+          }
+        },
+        "medvidqa": {
+          "n_questions": 318,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 26.7,
+              "trials": [
+                28.62,
+                24.84,
+                26.73
+              ]
+            },
+            "QT": {
+              "mean_accuracy": 70.3,
+              "trials": [
+                70.44,
+                70.13,
+                70.44
+              ]
+            },
+            "QV": {
+              "mean_accuracy": 81.1,
+              "trials": [
+                81.45,
+                80.82,
+                81.13
+              ],
+              "by_eim_facet": {
+                "ACTION": 87.8,
+                "SPATIAL": 69.4,
+                "TEMPORAL": 82.7,
+                "APPEARANCE": 91.3
+              }
+            },
+            "QTV": {
+              "mean_accuracy": 83.8,
+              "trials": [
+                83.96,
+                84.59,
+                82.7
+              ]
+            }
+          }
+        },
+        "simulated_telehealth": {
+          "n_questions": 1833,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 29.2,
+              "trials": [
+                28.81,
+                29.62,
+                29.24
+              ],
+              "gold_split_1187_mean": 30.6,
+              "dev_split_mean": 30.6,
+              "test_split_mean": 28.9,
+              "paper_1840_mean": 29.2
+            },
+            "QT": {
+              "mean_accuracy": 52.7,
+              "trials": [
+                52.37,
+                52.97,
+                52.76
+              ],
+              "gold_split_1187_mean": 57.2,
+              "dev_split_mean": 52.2,
+              "test_split_mean": 52.8,
+              "paper_1840_mean": 52.8
+            },
+            "QV": {
+              "mean_accuracy": 72.7,
+              "trials": [
+                72.78,
+                73.0,
+                72.34
+              ],
+              "by_eim_facet": {
+                "ACTION": 79.8,
+                "SPATIAL": 67.0,
+                "TEMPORAL": 67.5,
+                "APPEARANCE": 79.0
+              },
+              "gold_split_1187_mean": 85.9,
+              "dev_split_mean": 72.1,
+              "test_split_mean": 72.8,
+              "paper_1840_mean": 72.7
+            },
+            "QTV": {
+              "mean_accuracy": 78.3,
+              "trials": [
+                78.34,
+                78.18,
+                78.34
+              ],
+              "gold_split_1187_mean": 90.5,
+              "dev_split_mean": 78.0,
+              "test_split_mean": 78.4,
+              "paper_1840_mean": 78.3
+            }
+          }
+        }
+      }
+    },
+    "gpt-5.6-terra": {
+      "display_name": "GPT-5.6-Terra",
+      "benchmarks": {
+        "youtube_reddit": {
+          "n_questions": 195,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 21.4,
+              "trials": [
+                19.49,
+                22.05,
+                22.56
+              ]
+            },
+            "QT": {
+              "mean_accuracy": 23.9,
+              "trials": [
+                24.62,
+                21.54,
+                25.64
+              ]
+            },
+            "QV": {
+              "mean_accuracy": 66.8,
+              "trials": [
+                68.21,
+                67.18,
+                65.13
+              ],
+              "by_eim_facet": {
+                "ACTION": 76.5,
+                "SPATIAL": 69.2,
+                "TEMPORAL": 56.5,
+                "APPEARANCE": 71.0
+              }
+            },
+            "QTV": {
+              "mean_accuracy": 66.0,
+              "trials": [
+                64.62,
+                67.69,
+                65.64
+              ]
+            }
+          }
+        },
+        "medvidqa": {
+          "n_questions": 318,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 21.7,
+              "trials": [
+                21.38,
+                20.75,
+                22.96
+              ]
+            },
+            "QT": {
+              "mean_accuracy": 64.7,
+              "trials": [
+                62.89,
+                66.35,
+                64.78
+              ]
+            },
+            "QV": {
+              "mean_accuracy": 75.2,
+              "trials": [
+                73.58,
+                76.1,
+                75.79
+              ],
+              "by_eim_facet": {
+                "ACTION": 83.3,
+                "SPATIAL": 66.0,
+                "TEMPORAL": 74.2,
+                "APPEARANCE": 83.3
+              }
+            },
+            "QTV": {
+              "mean_accuracy": 81.9,
+              "trials": [
+                82.7,
+                82.08,
+                80.82
+              ]
+            }
+          }
+        },
+        "simulated_telehealth": {
+          "n_questions": 1833,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 22.9,
+              "trials": [
+                23.35,
+                22.75,
+                22.7
+              ],
+              "gold_split_1187_mean": 23.8,
+              "dev_split_mean": 23.6,
+              "test_split_mean": 22.8,
+              "paper_1840_mean": 23.0
+            },
+            "QT": {
+              "mean_accuracy": 42.7,
+              "trials": [
+                42.77,
+                42.94,
+                42.28
+              ],
+              "gold_split_1187_mean": 45.8,
+              "dev_split_mean": 41.1,
+              "test_split_mean": 43.0,
+              "paper_1840_mean": 42.7
+            },
+            "QV": {
+              "mean_accuracy": 65.6,
+              "trials": [
+                65.03,
+                65.25,
+                66.5
+              ],
+              "by_eim_facet": {
+                "ACTION": 73.8,
+                "SPATIAL": 58.1,
+                "TEMPORAL": 64.1,
+                "APPEARANCE": 70.0
+              },
+              "gold_split_1187_mean": 77.6,
+              "dev_split_mean": 66.7,
+              "test_split_mean": 65.3,
+              "paper_1840_mean": 65.6
+            },
+            "QTV": {
+              "mean_accuracy": 70.7,
+              "trials": [
+                70.49,
+                70.1,
+                71.47
+              ],
+              "gold_split_1187_mean": 81.6,
+              "dev_split_mean": 69.3,
+              "test_split_mean": 71.0,
+              "paper_1840_mean": 70.7
+            }
+          }
+        }
+      }
+    },
+    "claude-opus-5": {
+      "display_name": "Claude Opus 5",
+      "benchmarks": {
+        "youtube_reddit": {
+          "n_questions": 195,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 26.7,
+              "trials": [
+                27.18,
+                26.67,
+                26.15
+              ]
+            },
+            "QT": {
+              "mean_accuracy": 27.7,
+              "trials": [
+                27.69,
+                28.72,
+                26.67
+              ]
+            },
+            "QV": {
+              "mean_accuracy": 65.6,
+              "trials": [
+                66.67,
+                64.62,
+                65.64
+              ],
+              "by_eim_facet": {
+                "ACTION": 68.6,
+                "SPATIAL": 60.4,
+                "TEMPORAL": 58.1,
+                "APPEARANCE": 79.7
+              }
+            },
+            "QTV": {
+              "mean_accuracy": 66.7,
+              "trials": [
+                65.64,
+                67.69,
+                66.67
+              ]
+            }
+          }
+        },
+        "medvidqa": {
+          "n_questions": 318,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 24.8,
+              "trials": [
+                25.79,
+                25.79,
+                22.96
+              ]
+            },
+            "QT": {
+              "mean_accuracy": 69.6,
+              "trials": [
+                68.87,
+                70.13,
+                69.81
+              ]
+            },
+            "QV": {
+              "mean_accuracy": 73.9,
+              "trials": [
+                73.27,
+                73.27,
+                75.16
+              ],
+              "by_eim_facet": {
+                "ACTION": 80.6,
+                "SPATIAL": 61.8,
+                "TEMPORAL": 71.6,
+                "APPEARANCE": 93.5
+              }
+            },
+            "QTV": {
+              "mean_accuracy": 79.6,
+              "trials": [
+                78.93,
+                79.56,
+                80.19
+              ]
+            }
+          }
+        },
+        "simulated_telehealth": {
+          "n_questions": 1833,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 25.8,
+              "trials": [
+                25.86,
+                25.53,
+                26.08
+              ],
+              "gold_split_1187_mean": 25.4,
+              "dev_split_mean": 25.8,
+              "test_split_mean": 25.8,
+              "paper_1840_mean": 25.9
+            },
+            "QT": {
+              "mean_accuracy": 48.9,
+              "trials": [
+                48.99,
+                48.17,
+                49.43
+              ],
+              "gold_split_1187_mean": 52.0,
+              "dev_split_mean": 47.5,
+              "test_split_mean": 49.2,
+              "paper_1840_mean": 49.0
+            },
+            "QV": {
+              "mean_accuracy": 68.5,
+              "trials": [
+                68.14,
+                68.79,
+                68.47
+              ],
+              "by_eim_facet": {
+                "ACTION": 74.5,
+                "SPATIAL": 61.7,
+                "TEMPORAL": 67.6,
+                "APPEARANCE": 74.2
+              },
+              "gold_split_1187_mean": 78.9,
+              "dev_split_mean": 67.2,
+              "test_split_mean": 68.8,
+              "paper_1840_mean": 68.5
+            },
+            "QTV": {
+              "mean_accuracy": 75.6,
+              "trials": [
+                75.56,
+                75.45,
+                75.72
+              ],
+              "gold_split_1187_mean": 86.0,
+              "dev_split_mean": 76.1,
+              "test_split_mean": 75.5,
+              "paper_1840_mean": 75.6
+            }
+          }
+        }
+      }
+    },
+    "kimi-k3.1-pro": {
+      "display_name": "Kimi K3.1 Pro",
+      "benchmarks": {
+        "youtube_reddit": {
+          "n_questions": 195,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 23.6,
+              "trials": [
+                24.62,
+                25.13,
+                21.03
+              ]
+            },
+            "QT": {
+              "mean_accuracy": 24.3,
+              "trials": [
+                23.08,
+                25.13,
+                24.62
+              ]
+            },
+            "QV": {
+              "mean_accuracy": 69.7,
+              "trials": [
+                67.69,
+                70.26,
+                71.28
+              ],
+              "by_eim_facet": {
+                "ACTION": 72.5,
+                "SPATIAL": 70.4,
+                "TEMPORAL": 65.6,
+                "APPEARANCE": 72.5
+              }
+            },
+            "QTV": {
+              "mean_accuracy": 72.3,
+              "trials": [
+                71.79,
+                72.82,
+                72.31
+              ]
+            }
+          }
+        },
+        "medvidqa": {
+          "n_questions": 318,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 28.7,
+              "trials": [
+                29.56,
+                28.62,
+                27.99
+              ]
+            },
+            "QT": {
+              "mean_accuracy": 68.1,
+              "trials": [
+                68.24,
+                69.18,
+                66.98
+              ]
+            },
+            "QV": {
+              "mean_accuracy": 83.1,
+              "trials": [
+                83.65,
+                83.65,
+                82.08
+              ],
+              "by_eim_facet": {
+                "ACTION": 87.8,
+                "SPATIAL": 76.7,
+                "TEMPORAL": 83.3,
+                "APPEARANCE": 88.4
+              }
+            },
+            "QTV": {
+              "mean_accuracy": 86.5,
+              "trials": [
+                86.79,
+                86.48,
+                86.16
+              ]
+            }
+          }
+        },
+        "simulated_telehealth": {
+          "n_questions": 1833,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 26.1,
+              "trials": [
+                26.08,
+                25.8,
+                26.35
+              ],
+              "gold_split_1187_mean": 26.6,
+              "dev_split_mean": 24.0,
+              "test_split_mean": 26.6,
+              "paper_1840_mean": 26.1
+            },
+            "QT": {
+              "mean_accuracy": 47.5,
+              "trials": [
+                47.08,
+                47.35,
+                48.01
+              ],
+              "gold_split_1187_mean": 50.5,
+              "dev_split_mean": 47.6,
+              "test_split_mean": 47.5,
+              "paper_1840_mean": 47.5
+            },
+            "QV": {
+              "mean_accuracy": 70.7,
+              "trials": [
+                71.25,
+                69.94,
+                70.81
+              ],
+              "by_eim_facet": {
+                "ACTION": 74.7,
+                "SPATIAL": 67.7,
+                "TEMPORAL": 67.3,
+                "APPEARANCE": 74.0
+              },
+              "gold_split_1187_mean": 83.9,
+              "dev_split_mean": 69.8,
+              "test_split_mean": 70.9,
+              "paper_1840_mean": 70.7
+            },
+            "QTV": {
+              "mean_accuracy": 76.3,
+              "trials": [
+                75.72,
+                76.6,
+                76.7
+              ],
+              "gold_split_1187_mean": 89.0,
+              "dev_split_mean": 76.9,
+              "test_split_mean": 76.2,
+              "paper_1840_mean": 76.4
+            }
+          }
+        }
+      }
+    },
+    "gemma-4-31b-it": {
+      "display_name": "Gemma 4 31B IT",
+      "benchmarks": {
+        "youtube_reddit": {
+          "n_questions": 195,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 19.3,
+              "trials": [
+                21.54,
+                20.0,
+                16.41
+              ]
+            },
+            "QT": {
+              "mean_accuracy": 25.8,
+              "trials": [
+                26.67,
+                25.13,
+                25.64
+              ]
+            },
+            "QV": {
+              "mean_accuracy": 66.3,
+              "trials": [
+                66.67,
+                65.64,
+                66.67
+              ],
+              "by_eim_facet": {
+                "ACTION": 66.7,
+                "SPATIAL": 64.2,
+                "TEMPORAL": 61.8,
+                "APPEARANCE": 74.6
+              }
+            },
+            "QTV": {
+              "mean_accuracy": 67.5,
+              "trials": [
+                67.69,
+                68.21,
+                66.67
+              ]
+            }
+          }
+        },
+        "medvidqa": {
+          "n_questions": 318,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 25.7,
+              "trials": [
+                25.16,
+                25.79,
+                26.1
+              ]
+            },
+            "QT": {
+              "mean_accuracy": 61.5,
+              "trials": [
+                59.12,
+                62.89,
+                62.58
+              ]
+            },
+            "QV": {
+              "mean_accuracy": 67.1,
+              "trials": [
+                67.3,
+                66.98,
+                66.98
+              ],
+              "by_eim_facet": {
+                "ACTION": 77.9,
+                "SPATIAL": 54.9,
+                "TEMPORAL": 62.1,
+                "APPEARANCE": 86.2
+              }
+            },
+            "QTV": {
+              "mean_accuracy": 78.2,
+              "trials": [
+                78.62,
+                77.04,
+                78.93
+              ]
+            }
+          }
+        },
+        "simulated_telehealth": {
+          "n_questions": 1833,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 17.5,
+              "trials": [
+                16.58,
+                18.0,
+                17.89
+              ],
+              "gold_split_1187_mean": 17.0,
+              "dev_split_mean": 17.9,
+              "test_split_mean": 17.4,
+              "paper_1840_mean": 17.5
+            },
+            "QT": {
+              "mean_accuracy": 40.2,
+              "trials": [
+                39.93,
+                40.53,
+                40.21
+              ],
+              "gold_split_1187_mean": 42.8,
+              "dev_split_mean": 39.4,
+              "test_split_mean": 40.4,
+              "paper_1840_mean": 40.3
+            },
+            "QV": {
+              "mean_accuracy": 59.7,
+              "trials": [
+                60.07,
+                59.79,
+                59.36
+              ],
+              "by_eim_facet": {
+                "ACTION": 66.5,
+                "SPATIAL": 53.0,
+                "TEMPORAL": 60.6,
+                "APPEARANCE": 62.3
+              },
+              "gold_split_1187_mean": 70.3,
+              "dev_split_mean": 61.2,
+              "test_split_mean": 59.4,
+              "paper_1840_mean": 59.8
+            },
+            "QTV": {
+              "mean_accuracy": 67.1,
+              "trials": [
+                66.83,
+                67.27,
+                67.1
+              ],
+              "gold_split_1187_mean": 78.3,
+              "dev_split_mean": 65.4,
+              "test_split_mean": 67.5,
+              "paper_1840_mean": 67.1
+            }
+          }
+        }
+      }
+    },
+    "gemma-4-26b-a4b-it": {
+      "display_name": "Gemma 4 26B-A4B IT",
+      "benchmarks": {
+        "youtube_reddit": {
+          "n_questions": 195,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 13.7,
+              "trials": [
+                14.36,
+                12.82,
+                13.85
+              ]
+            },
+            "QT": {
+              "mean_accuracy": 15.7,
+              "trials": [
+                14.87,
+                16.92,
+                15.38
+              ]
+            },
+            "QV": {
+              "mean_accuracy": 61.2,
+              "trials": [
+                61.03,
+                63.08,
+                59.49
+              ],
+              "by_eim_facet": {
+                "ACTION": 78.4,
+                "SPATIAL": 52.8,
+                "TEMPORAL": 52.2,
+                "APPEARANCE": 70.3
+              }
+            },
+            "QTV": {
+              "mean_accuracy": 63.4,
+              "trials": [
+                62.56,
+                63.59,
+                64.1
+              ]
+            }
+          }
+        },
+        "medvidqa": {
+          "n_questions": 318,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 22.6,
+              "trials": [
+                23.58,
+                21.7,
+                22.64
+              ]
+            },
+            "QT": {
+              "mean_accuracy": 58.1,
+              "trials": [
+                59.12,
+                57.23,
+                57.86
+              ]
+            },
+            "QV": {
+              "mean_accuracy": 63.1,
+              "trials": [
+                63.84,
+                65.09,
+                60.38
+              ],
+              "by_eim_facet": {
+                "ACTION": 74.3,
+                "SPATIAL": 48.6,
+                "TEMPORAL": 59.5,
+                "APPEARANCE": 83.3
+              }
+            },
+            "QTV": {
+              "mean_accuracy": 73.9,
+              "trials": [
+                72.01,
+                75.79,
+                73.9
+              ]
+            }
+          }
+        },
+        "simulated_telehealth": {
+          "n_questions": 1833,
+          "conditions": {
+            "Q": {
+              "mean_accuracy": 14.1,
+              "trials": [
+                14.13,
+                13.31,
+                14.73
+              ],
+              "gold_split_1187_mean": 14.5,
+              "dev_split_mean": 14.5,
+              "test_split_mean": 14.0,
+              "paper_1840_mean": 14.1
+            },
+            "QT": {
+              "mean_accuracy": 37.2,
+              "trials": [
+                37.37,
+                37.32,
+                36.77
+              ],
+              "gold_split_1187_mean": 39.7,
+              "dev_split_mean": 34.6,
+              "test_split_mean": 37.8,
+              "paper_1840_mean": 37.2
+            },
+            "QV": {
+              "mean_accuracy": 57.4,
+              "trials": [
+                57.99,
+                56.9,
+                57.34
+              ],
+              "by_eim_facet": {
+                "ACTION": 63.9,
+                "SPATIAL": 51.3,
+                "TEMPORAL": 55.6,
+                "APPEARANCE": 61.7
+              },
+              "gold_split_1187_mean": 67.3,
+              "dev_split_mean": 58.1,
+              "test_split_mean": 57.2,
+              "paper_1840_mean": 57.5
+            },
+            "QTV": {
+              "mean_accuracy": 64.5,
+              "trials": [
+                64.87,
+                64.76,
+                63.94
+              ],
+              "gold_split_1187_mean": 75.0,
+              "dev_split_mean": 61.3,
+              "test_split_mean": 65.3,
+              "paper_1840_mean": 64.6
+            }
+          }
+        }
+      }
+    }
+  }
+}

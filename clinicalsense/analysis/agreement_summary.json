@@ -1,0 +1,209 @@
+{
+  "author_audit": {
+    "medvidqa": {
+      "n_audited": 336,
+      "key_errors": 18,
+      "invalid_or_ambiguous_questions": 15,
+      "n_pass": 303,
+      "precision_pct": 90.2,
+      "wilson95_pct": [
+        86.5,
+        92.9
+      ],
+      "n_released_after_correction": 318
+    },
+    "youtube_reddit": {
+      "n_audited": 206,
+      "key_errors": 9,
+      "invalid_or_ambiguous_questions": 10,
+      "n_pass": 187,
+      "precision_pct": 90.8,
+      "wilson95_pct": [
+        86.0,
+        94.0
+      ],
+      "n_released_after_correction": 195
+    },
+    "simulated_telehealth": {
+      "n_audited": 133,
+      "key_errors": 35,
+      "invalid_or_ambiguous_questions": 13,
+      "invalid_questions": 2,
+      "ambiguous_questions": 11,
+      "n_pass": 85,
+      "n_fail": 48,
+      "precision_pct": 63.9,
+      "wilson95_pct": [
+        55.5,
+        71.6
+      ],
+      "note": "Audited on a 133-item subset (from the 182-item pilot pool, excluding 3 ABSENCE items). Generated answer keys are retained unmodified in the benchmark."
+    }
+  },
+  "three_resident_validation": {
+    "release_1833": {
+      "n_items": 1833,
+      "raters": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "key_chosen_3_of_3": {
+        "n": 751,
+        "pct": 41.0
+      },
+      "key_chosen_ge_2_of_3": {
+        "n": 1150,
+        "pct": 62.7
+      },
+      "key_chosen_ge_1_of_3": {
+        "n": 1483,
+        "pct": 80.9
+      },
+      "gold_split_ge_2_of_3_with_alternates": {
+        "n": 1187,
+        "pct": 64.8
+      },
+      "exact_answer_mean_pairwise_agreement_pct": 60.2,
+      "exact_answer_fleiss_kappa": 0.56,
+      "per_rater_key_agreement_pct": {
+        "R1": {
+          "strict": 65.5,
+          "with_alternates": 68.5
+        },
+        "R2": {
+          "strict": 57.6,
+          "with_alternates": 58.9
+        },
+        "R3": {
+          "strict": 61.5,
+          "with_alternates": 62.8
+        }
+      },
+      "by_eim_facet": {
+        "ACTION": {
+          "n": 526,
+          "key_chosen_3_of_3_pct": 50.2,
+          "key_chosen_ge_2_of_3_pct": 73.0,
+          "key_chosen_ge_1_of_3_pct": 84.6,
+          "gold_split_n": 391,
+          "gold_split_pct": 74.3,
+          "mean_pairwise_agreement_pct": 68.6,
+          "exact_answer_fleiss_kappa": 0.65
+        },
+        "SPATIAL": {
+          "n": 683,
+          "key_chosen_3_of_3_pct": 38.5,
+          "key_chosen_ge_2_of_3_pct": 57.4,
+          "key_chosen_ge_1_of_3_pct": 76.9,
+          "gold_split_n": 412,
+          "gold_split_pct": 60.3,
+          "mean_pairwise_agreement_pct": 60.0,
+          "exact_answer_fleiss_kappa": 0.56
+        },
+        "TEMPORAL": {
+          "n": 323,
+          "key_chosen_3_of_3_pct": 39.6,
+          "key_chosen_ge_2_of_3_pct": 60.1,
+          "key_chosen_ge_1_of_3_pct": 80.5,
+          "gold_split_n": 197,
+          "gold_split_pct": 61.0,
+          "mean_pairwise_agreement_pct": 56.9,
+          "exact_answer_fleiss_kappa": 0.52
+        },
+        "APPEARANCE": {
+          "n": 301,
+          "key_chosen_3_of_3_pct": 31.9,
+          "key_chosen_ge_2_of_3_pct": 59.8,
+          "key_chosen_ge_1_of_3_pct": 84.1,
+          "gold_split_n": 187,
+          "gold_split_pct": 62.1,
+          "mean_pairwise_agreement_pct": 49.8,
+          "exact_answer_fleiss_kappa": 0.44
+        }
+      }
+    },
+    "paper_1840": {
+      "n_items": 1840,
+      "raters": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "key_chosen_3_of_3": {
+        "n": 755,
+        "pct": 41.0
+      },
+      "key_chosen_ge_2_of_3": {
+        "n": 1155,
+        "pct": 62.8
+      },
+      "key_chosen_ge_1_of_3": {
+        "n": 1489,
+        "pct": 80.9
+      },
+      "gold_split_ge_2_of_3_with_alternates": {
+        "n": 1192,
+        "pct": 64.8
+      },
+      "exact_answer_mean_pairwise_agreement_pct": 60.3,
+      "exact_answer_fleiss_kappa": 0.56,
+      "per_rater_key_agreement_pct": {
+        "R1": {
+          "strict": 65.5,
+          "with_alternates": 68.5
+        },
+        "R2": {
+          "strict": 57.6,
+          "with_alternates": 58.9
+        },
+        "R3": {
+          "strict": 61.6,
+          "with_alternates": 62.9
+        }
+      },
+      "by_eim_facet": {
+        "ACTION": {
+          "n": 528,
+          "key_chosen_3_of_3_pct": 50.2,
+          "key_chosen_ge_2_of_3_pct": 73.1,
+          "key_chosen_ge_1_of_3_pct": 84.7,
+          "gold_split_n": 393,
+          "gold_split_pct": 74.4,
+          "mean_pairwise_agreement_pct": 68.6,
+          "exact_answer_fleiss_kappa": 0.65
+        },
+        "SPATIAL": {
+          "n": 688,
+          "key_chosen_3_of_3_pct": 38.7,
+          "key_chosen_ge_2_of_3_pct": 57.4,
+          "key_chosen_ge_1_of_3_pct": 76.9,
+          "gold_split_n": 415,
+          "gold_split_pct": 60.3,
+          "mean_pairwise_agreement_pct": 60.1,
+          "exact_answer_fleiss_kappa": 0.56
+        },
+        "TEMPORAL": {
+          "n": 323,
+          "key_chosen_3_of_3_pct": 39.6,
+          "key_chosen_ge_2_of_3_pct": 60.1,
+          "key_chosen_ge_1_of_3_pct": 80.5,
+          "gold_split_n": 197,
+          "gold_split_pct": 61.0,
+          "mean_pairwise_agreement_pct": 56.9,
+          "exact_answer_fleiss_kappa": 0.52
+        },
+        "APPEARANCE": {
+          "n": 301,
+          "key_chosen_3_of_3_pct": 31.9,
+          "key_chosen_ge_2_of_3_pct": 59.8,
+          "key_chosen_ge_1_of_3_pct": 84.1,
+          "gold_split_n": 187,
+          "gold_split_pct": 62.1,
+          "mean_pairwise_agreement_pct": 49.8,
+          "exact_answer_fleiss_kappa": 0.44
+        }
+      }
+    }
+  }
+}
